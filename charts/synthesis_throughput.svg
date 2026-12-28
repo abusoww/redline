@@ -11,7 +11,7 @@
   </style>
   <rect x="0.5" y="0.5" width="879" height="399" rx="8" fill="#ffffff" stroke="#d0d7de"/>
   <text x="28" y="32" class="title">Commit Synthesis Throughput: git CLI vs. git fast-import vs. redline</text>
-  <text x="28" y="50" class="sub">Log-scale commits/sec on i7-1355U (12 threads, SHA-NI) — verified 100% valid Git repositories</text>
+  <text x="28" y="50" class="sub">Log-scale commits/sec on i7-1355U (12 threads, SHA-NI), verified with git fsck</text>
   <line x1="250.0" y1="76.0" x2="250.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
   <text x="250.0" y="354.0" text-anchor="middle" class="ax mono">100/s</text>
   <line x1="346.4" y1="76.0" x2="346.4" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
