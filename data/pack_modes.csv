@@ -1,0 +1,7 @@
+commits,mode,topology,pack_files,gen_secs,gen_commits_per_sec,gen_rss_mib,pack_bytes,idx_bytes,cg_bytes,bytes_per_commit,rev_list_cold_secs,rev_list_cold_rss_mib,rev_list_cold_status,rev_parse_mid_cold_secs,cg_write_secs,cg_write_rss_mib,cg_write_status,rev_list_warm_secs,rev_list_warm_rss_mib,rev_parse_mid_warm_secs,fsck_secs,fsck_rss_mib,fsck_status,git_index_pack_secs,git_index_pack_rss_mib,repack_secs
+5000000,"delta-stored","linear",1,0.9044,5528320.6,326.3,326202605,140001100,300001112,93.24,7.2173,912.0,ok,3.4089,20.8418,1438.6,ok,4.0102,841.6,2.4055,34.8667,2050.7,ok,,,
+5000000,"delta-star","linear",1,15.5751,321025.4,326.3,310364688,140001100,300001112,90.07,9.1255,897.5,ok,4.5067,24.0495,1422.0,ok,2.7042,842.3,1.1999,24.5555,2036.0,ok,,,
+5000000,"delta-chain","linear",1,0.9761,5122323.7,326.3,327214676,140001100,300001112,93.44,5.9107,1071.4,ok,3.3129,18.3403,1595.7,ok,2.5043,842.2,1.1079,58.0199,2209.8,ok,,,
+5000000,"plain","linear",1,9.7714,511699.9,326.3,627817692,140001100,300001112,153.56,15.5361,1196.3,ok,7.6173,26.5617,1722.6,ok,2.4053,842.5,1.2510,39.9786,2333.1,ok,,,
+5000000,"delta-stored+midx","linear",5,0.7903,6326996.4,326.3,326202839,140005388,300001112,93.24,6.1136,940.7,ok,3.3059,17.9376,1464.5,ok,2.5037,842.3,1.2515,24.9589,2079.3,ok,,,
+5000000,"plain","dag(b=4,m=64)",1,27.6697,180703.0,326.3,625760800,140001100,300001112,153.15,18.5366,1194.1,ok,,32.9757,1666.0,ok,2.6072,842.1,,43.0037,2335.6,ok,,,

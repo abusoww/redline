@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 492" width="920" height="492">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111827; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .title { font-size: 16px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #6b7280; }
+    .ax { font-size: 11px; fill: #6b7280; }
+    .ax-title { font-size: 11.5px; font-weight: 600; fill: #111827; }
+    .legend { font-size: 11px; fill: #111827; }
+    .annot { font-size: 10.5px; font-weight: 600; paint-order: stroke; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+  </style>
+  <rect x="0.5" y="0.5" width="919" height="491" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="32" class="title">On-Disk Repository Footprint Across Scale</text>
+  <text x="28" y="50" class="sub">Depth-1 star-delta packfile (.pack), pack index (.idx v2), and commit-graph</text>
+  <line x1="78.0" y1="378.0" x2="878.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="382.0" text-anchor="end" class="ax mono">512 KiB</text>
+  <line x1="78.0" y1="358.3" x2="878.0" y2="358.3" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="362.3" text-anchor="end" class="ax mono">1 MiB</text>
+  <line x1="78.0" y1="292.8" x2="878.0" y2="292.8" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="296.8" text-anchor="end" class="ax mono">10 MiB</text>
+  <line x1="78.0" y1="227.3" x2="878.0" y2="227.3" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="231.3" text-anchor="end" class="ax mono">100 MiB</text>
+  <line x1="78.0" y1="161.2" x2="878.0" y2="161.2" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="165.2" text-anchor="end" class="ax mono">1 GiB</text>
+  <line x1="78.0" y1="95.7" x2="878.0" y2="95.7" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="99.7" text-anchor="end" class="ax mono">10 GiB</text>
+  <line x1="78.0" y1="76.0" x2="878.0" y2="76.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="68.0" y="80.0" text-anchor="end" class="ax mono">20 GiB</text>
+  <line x1="78.0" y1="76.0" x2="78.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="78.0" y="396.0" text-anchor="middle" class="ax mono">10k</text>
+  <line x1="278.0" y1="76.0" x2="278.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="278.0" y="396.0" text-anchor="middle" class="ax mono">100k</text>
+  <line x1="478.0" y1="76.0" x2="478.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="478.0" y="396.0" text-anchor="middle" class="ax mono">1M</text>
+  <line x1="678.0" y1="76.0" x2="678.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="678.0" y="396.0" text-anchor="middle" class="ax mono">10M</text>
+  <line x1="817.8" y1="76.0" x2="817.8" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="817.8" y="396.0" text-anchor="middle" class="ax mono">50M</text>
+  <line x1="878.0" y1="76.0" x2="878.0" y2="378.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="878.0" y="396.0" text-anchor="middle" class="ax mono">100M</text>
+  <line x1="78.0" y1="378.0" x2="878.0" y2="378.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <line x1="78.0" y1="76.0" x2="78.0" y2="378.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <text x="478.0" y="418.0" text-anchor="middle" class="ax-title">Commit count (log scale)</text>
+  <text x="20" y="227.0" text-anchor="middle" transform="rotate(-90 20 227.0)" class="ax-title">On-disk size (MiB, log scale)</text>
+  <line x1="78.0" y1="141.5" x2="878.0" y2="141.5" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="86.0" y="135.5" text-anchor="start" class="annot" style="fill:#dc2626">2 GiB (.idx 64-bit offset threshold)</text>
+  <path d="M78.0,371.8 L278.0,306.3 L417.8,260.5 L478.0,240.8 L557.6,214.8 L617.8,195.1 L678.0,175.4 L757.6,149.3 L817.8,129.6 L878.0,109.9" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <circle cx="78.0" cy="371.8" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="278.0" cy="306.3" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="417.8" cy="260.5" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="478.0" cy="240.8" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="557.6" cy="214.8" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="617.8" cy="195.1" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="678.0" cy="175.4" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="757.6" cy="149.3" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="817.8" cy="129.6" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="878.0" cy="109.9" r="3.4" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M78.0,361.6 L278.0,296.1 L417.8,250.4 L478.0,230.7 L557.6,204.6 L617.8,184.9 L678.0,165.2 L757.6,139.1 L817.8,118.6 L878.0,98.1" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <circle cx="78.0" cy="361.6" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="278.0" cy="296.1" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="417.8" cy="250.4" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="478.0" cy="230.7" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="557.6" cy="204.6" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="617.8" cy="184.9" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="678.0" cy="165.2" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="757.6" cy="139.1" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="817.8" cy="118.6" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="878.0" cy="98.1" r="3.4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M78.0,347.5 L278.0,282.0 L417.8,236.3 L478.0,216.5 L557.6,190.5 L617.8,170.8 L678.0,151.1 L757.6,125.0 L817.8,104.8" fill="none" stroke="#d97706" stroke-width="2.2"/>
+  <circle cx="78.0" cy="347.5" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="278.0" cy="282.0" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="417.8" cy="236.3" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="478.0" cy="216.5" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="557.6" cy="190.5" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="617.8" cy="170.8" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="678.0" cy="151.1" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="757.6" cy="125.0" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="817.8" cy="104.8" r="3.4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="78.0" y1="440.0" x2="96.0" y2="440.0" stroke="#334155" stroke-width="2.5" stroke-dasharray="4,3"/>
+  <text x="102.0" y="444.0" class="legend">.pack only (~65 B/c)</text>
+  <line x1="344.7" y1="440.0" x2="362.7" y2="440.0" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="368.7" y="444.0" class="legend">.pack + .idx (~93-101 B/c)</text>
+  <line x1="611.3" y1="440.0" x2="629.3" y2="440.0" stroke="#d97706" stroke-width="2.5"/>
+  <text x="635.3" y="444.0" class="legend">.pack + .idx + commit-graph (~155 B/c)</text>
+</svg>

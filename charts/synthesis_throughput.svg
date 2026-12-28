@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111827; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .title { font-size: 16px; font-weight: 700; }
+    .sub { font-size: 12px; fill: #6b7280; }
+    .ax { font-size: 11px; fill: #6b7280; }
+    .ax-title { font-size: 11.5px; font-weight: 600; fill: #111827; }
+    .legend { font-size: 11px; fill: #111827; }
+    .annot { font-size: 10.5px; font-weight: 600; paint-order: stroke; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="399" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="32" class="title">Commit Synthesis Throughput: git CLI vs. git fast-import vs. redline</text>
+  <text x="28" y="50" class="sub">Log-scale commits/sec on i7-1355U (12 threads, SHA-NI) — verified 100% valid Git repositories</text>
+  <line x1="250.0" y1="76.0" x2="250.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="250.0" y="354.0" text-anchor="middle" class="ax mono">100/s</text>
+  <line x1="346.4" y1="76.0" x2="346.4" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="346.4" y="354.0" text-anchor="middle" class="ax mono">1k/s</text>
+  <line x1="442.8" y1="76.0" x2="442.8" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="442.8" y="354.0" text-anchor="middle" class="ax mono">10k/s</text>
+  <line x1="539.2" y1="76.0" x2="539.2" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="539.2" y="354.0" text-anchor="middle" class="ax mono">100k/s</text>
+  <line x1="635.6" y1="76.0" x2="635.6" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="635.6" y="354.0" text-anchor="middle" class="ax mono">1M/s</text>
+  <line x1="732.0" y1="76.0" x2="732.0" y2="336.0" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="732.0" y="354.0" text-anchor="middle" class="ax mono">10M/s</text>
+  <text x="238.0" y="104.0" text-anchor="end" class="legend">git commit --allow-empty loop</text>
+  <rect x="250.0" y="86.0" width="23.7" height="28" rx="3" fill="#334155"/>
+  <text x="281.7" y="104.0" class="ax mono" style="fill:#111827;font-weight:600">176/s (499 B/c)</text>
+  <text x="238.0" y="156.0" text-anchor="end" class="legend">git fast-import (stream)</text>
+  <rect x="250.0" y="138.0" width="275.0" height="28" rx="3" fill="#334155"/>
+  <text x="533.0" y="156.0" class="ax mono" style="fill:#111827;font-weight:600">71.3k/s (153 B/c)</text>
+  <text x="238.0" y="208.0" text-anchor="end" class="legend">redline (plain, libdeflate L1)</text>
+  <rect x="250.0" y="190.0" width="349.1" height="28" rx="3" fill="#2563eb"/>
+  <text x="607.1" y="208.0" class="ax mono" style="fill:#111827;font-weight:600">417.7k/s (154 B/c)</text>
+  <text x="238.0" y="260.0" text-anchor="end" class="legend">redline (delta-star, libdeflate L6)</text>
+  <rect x="250.0" y="242.0" width="343.4" height="28" rx="3" fill="#2563eb"/>
+  <text x="601.4" y="260.0" class="ax mono" style="fill:#111827;font-weight:600">364.9k/s (90 B/c)</text>
+  <text x="238.0" y="312.0" text-anchor="end" class="legend">redline (delta-stored, SHA-NI)</text>
+  <rect x="250.0" y="294.0" width="459.9" height="28" rx="3" fill="#dc2626"/>
+  <text x="717.9" y="312.0" class="ax mono" style="fill:#111827;font-weight:600">5.90M/s (93 B/c)</text>
+</svg>

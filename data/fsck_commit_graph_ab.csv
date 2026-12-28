@@ -1,0 +1,4 @@
+commits,condition,wall_secs,peak_rss_mib,bytes_per_commit_rss,status
+10000000,"fsck --full (no commit-graph)",17.18,2306.8,241.9,ok
+10000000,"commit-graph write --reachable",38.44,2799.8,293.6,ok
+10000000,"fsck --full (with commit-graph)",62.12,4088.9,428.8,ok

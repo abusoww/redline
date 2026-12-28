@@ -1,0 +1,6 @@
+method,commits,wall_secs,commits_per_sec,peak_rss_bytes,repo_bytes,bytes_per_commit
+"git commit --allow-empty loop",500,2.8397,176.1,0,249628,499.26
+"git fast-import (stream)",500000,7.0121,71304.9,55181312,76735703,153.47
+"redline (plain, libdeflate L1)",5000000,11.9702,417703.2,255918080,767818920,153.56
+"redline (delta-star, libdeflate L6)",5000000,13.7033,364876.9,267055104,450365916,90.07
+"redline (delta-stored, SHA-NI)",5000000,0.8474,5900359.4,227721216,466203833,93.24
